@@ -1,16 +1,42 @@
+# Environment variables - never commit real keys
 .env
 backend/.env
+frontend/.env
+
+# macOS
 .DS_Store
+backend/.DS_Store
+
+# Python
 backend/.venv/
 __pycache__/
-backend/.DS_Store
-backend/mock/*.mp4
-backend/mock/*.mov
-backend/mock/*.mkv
-backend/mock/*.webm
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Runtime artifacts - generated at runtime, not source
 backend/uploads/*.mp4
 backend/uploads/*.mov
 backend/uploads/*.mkv
 backend/uploads/*.webm
+backend/uploads/*.txt
+backend/uploads/*.pdf
+backend/reports/*.json
+backend/reports/*.txt
+
+# Test video inputs in mock folder
+backend/mock/*.mp4
+backend/mock/*.mov
+backend/mock/*.mkv
+backend/mock/*.webm
+
+# Node / frontend
 node_modules/
 frontend/node_modules/
+frontend/dist/
+frontend/.vite/
